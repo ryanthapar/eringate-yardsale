@@ -79,3 +79,4 @@ h3{margin:0 0 4px;color:var(--navy);font-size:1.1rem}
   nav a:not(.btn){display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.sub{margin:24px 0 4px;font-size:1.15rem}
