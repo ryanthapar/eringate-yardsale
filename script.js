@@ -1,7 +1,7 @@
 // ---- Site configuration -------------------------------------------------
 // Paste the Google Form link here (the "Send" > link, or the embed URL).
 // Leave empty to show a call/email fallback instead.
-const FORM_URL = "";
+const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeepoBbmfRC4wqyl8r5tlj_T_GfG6lF5p884PLfV9FEgSGsgA/viewform";
 
 const EVENT_DATE = new Date(2027, 4, 29, 8, 0);          // Sat May 29, 2027, 8:00 AM
 const REG_DEADLINE = new Date(2027, 2, 25, 23, 59, 59);  // Mar 25, 2027
