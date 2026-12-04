@@ -68,6 +68,13 @@ h3{margin:0 0 4px;color:var(--navy);font-size:1.1rem}
 .form-fallback{background:#fff;border:2px dashed var(--navy);border-radius:12px;padding:20px;text-align:center}
 .closed{background:#fff;border:3px solid var(--red);border-radius:12px;padding:14px;font-weight:700;color:var(--red);text-align:center}
 
+.contact{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:center}
+.avatar{width:200px;height:200px;border-radius:50%;object-fit:cover;border:6px solid var(--navy);box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.powered{max-width:320px;width:100%;height:auto}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.benefit{background:var(--sky);border-radius:14px;padding:20px}
+.benefit .ico{font-size:2rem;display:block}
+.benefit p{margin:0}
 .contact .big{font-size:1.3rem;font-weight:800}
 .contact .big a{text-decoration:none}
 
@@ -80,3 +87,5 @@ h3{margin:0 0 4px;color:var(--navy);font-size:1.1rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 .sub{margin:24px 0 4px;font-size:1.15rem}
+@media(max-width:900px){.benefits{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.benefits{grid-template-columns:1fr}.contact{grid-template-columns:1fr;justify-items:center;text-align:center}}
